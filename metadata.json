@@ -1,0 +1,6 @@
+{
+  "name": "The Empathic Detective",
+  "description": "Psychological true crime editorial studio, 4-movement script architect, ethical gatekeeper, semantic case matcher, and 3D mood studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
